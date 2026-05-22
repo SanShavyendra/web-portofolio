@@ -1,0 +1,254 @@
+/* ===== CV PAGE ===== */
+
+body{
+  min-height:100vh;
+  background:#ece7e7;
+  padding:30px;
+  font-family:Arial, sans-serif;
+  color:#2e2e2e;
+}
+
+/* WRAPPER */
+.cv-wrapper{
+  width:min(1050px,95%);
+  margin:auto;
+}
+
+/* BACK BUTTON */
+.back-btn{
+  display:inline-block;
+  margin-bottom:20px;
+  padding:10px 22px;
+  border-radius:999px;
+  background:#4a4a4a;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+/* GRID */
+.cv-grid{
+  display:grid;
+  grid-template-columns:340px 1fr;
+  gap:0;
+  background:#f3eeee;
+  overflow:hidden;
+}
+
+/* LEFT SIDEBAR */
+.cv-left{
+  background:#4b4b4b;
+  color:white;
+  position:relative;
+  padding-bottom:40px;
+}
+
+/* CIRCLE HEADER */
+.cv-top-shape{
+  position:relative;
+  height:320px;
+  overflow:hidden;
+}
+
+/* abu abu lingkaran */
+.cv-top-shape::before{
+  content:"";
+  position:absolute;
+  width:95px;
+  height:95px;
+  border:16px solid #c7c3ca;
+  border-right-color:transparent;
+  border-bottom-color:transparent;
+  border-radius:50%;
+  top:10px;
+  left:10px;
+  transform:rotate(-20deg);
+}
+
+/* SECTION */
+.sidebar-section{
+  padding:0 32px;
+  margin-top:28px;
+}
+
+/* TITLE */
+.sidebar-title{
+  background:#f3eeee;
+  color:#1e2430;
+  border-radius:999px;
+  padding:12px 28px;
+  font-size:1.1rem;
+  font-weight:900;
+  display:inline-block;
+  margin-bottom:20px;
+  letter-spacing:1px;
+}
+
+/* KONTAK */
+.contact-item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:18px;
+  font-size:.95rem;
+}
+
+.contact-item i{
+  width:22px;
+  text-align:center;
+}
+
+/* SKILLS */
+.skill-list{
+  padding-left:18px;
+  line-height:2;
+  font-weight:600;
+}
+
+/* RIGHT */
+.cv-right{
+  padding:40px 40px 50px;
+  background:#f3eeee;
+}
+
+/* HEADER */
+.cv-header h1{
+  font-size:3rem;
+  line-height:1.1;
+  font-weight:900;
+  color:#40455a;
+  margin-bottom:15px;
+  text-transform:uppercase;
+}
+
+.cv-header h3{
+  font-size:.95rem;
+  letter-spacing:4px;
+  font-weight:500;
+  color:#4b4b4b;
+  margin-bottom:15px;
+}
+
+.cv-line{
+  width:100%;
+  height:2px;
+  background:#979797;
+  margin-bottom:18px;
+}
+
+.bio{
+  font-size:.85rem;
+  line-height:1.7;
+  color:#575757;
+  margin-bottom:35px;
+}
+
+/* SECTION TITLE */
+.right-title{
+  background:#9d9797;
+  color:white;
+  padding:14px 24px;
+  border-radius:999px;
+  font-size:1.1rem;
+  font-weight:900;
+  margin-bottom:25px;
+  display:inline-block;
+}
+
+/* TIMELINE */
+.timeline{
+  border-left:4px solid #2f2f2f;
+  padding-left:18px;
+  margin-left:18px;
+  margin-bottom:40px;
+}
+
+.timeline .item{
+  margin-bottom:22px;
+  border:none;
+  padding:0;
+}
+
+.timeline h4{
+  font-size:1rem;
+  margin-bottom:5px;
+  font-weight:800;
+  color:#202020;
+}
+
+.timeline small{
+  font-weight:bold;
+  color:#3f3f3f;
+}
+
+.timeline p{
+  margin-top:8px;
+  line-height:1.7;
+  color:#5a5a5a;
+  font-size:.92rem;
+}
+
+/* DOWNLOAD BUTTON */
+.cv-download{
+  text-align:center;
+  margin-top:35px;
+}
+
+.cv-download a{
+  display:inline-block;
+  padding:14px 30px;
+  border-radius:999px;
+  background:#4b4b4b;
+  color:white;
+  text-decoration:none;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+  .cv-grid{
+    grid-template-columns:1fr;
+  }
+
+  .cv-header h1{
+    font-size:2.3rem;
+  }
+
+}
+.cv-top-shape{
+  position:relative;
+  height:320px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* lingkaran abu abu belakang */
+.cv-top-shape::before{
+  content:"";
+  position:absolute;
+  width:95px;
+  height:95px;
+  border:16px solid #c7c3ca;
+  border-right-color:transparent;
+  border-bottom-color:transparent;
+  border-radius:50%;
+  top:10px;
+  left:10px;
+  transform:rotate(-20deg);
+}
+
+/* FOTO BULAT */
+.cv-top-shape img{
+  width:280px;
+  height:280px;
+  border-radius:50%;
+  object-fit:cover;
+  border:8px solid #d9d3d3;
+  position:relative;
+  z-index:2;
+}
